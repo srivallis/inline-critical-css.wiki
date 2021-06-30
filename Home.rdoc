@@ -1,4 +1,4 @@
-**How to use this script for a website with many urls ?**
+=== How to use this script for a website with many urls ?
 
 Using Promises, we can run as many as urls we want. In app.js, replace the code with the below snippet:
 
